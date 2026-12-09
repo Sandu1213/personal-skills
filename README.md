@@ -12,6 +12,7 @@ personal-skills/
 │   └── handoff/
 ├── External/                       # 第三方外部 skill 索引，不是可直接加载的 skill
 ├── Work/                           # 工作类技能
+│   ├── app-competitor-research/
 │   ├── growth/
 │   ├── local-review/
 │   ├── qa-review/
@@ -46,6 +47,7 @@ personal-skills/
 | [local-review](Work/local-review/) | `review current changes`、`评审代码`、`评审 PR` | `使用 local-review skill，review 当前工作区改动` | 代码评审：工作区 / commit / PR 分级 findings 与通过结论 |
 | [qa-review](Work/qa-review/) | 复杂交付、质量标准、迭代验证 | `使用 qa-review skill，验收这个网站改版` | 复杂交付质量对齐：建立领域标准、迭代验证、便于人工审核的呈现 |
 | [growth](Work/growth/) | `growth log health`、`growth log english`、`growth log finance`、`growth report` | `growth log health 今天跑步 5 公里` | 个人成长追踪：健康、英语学习、财务计划的日常记录与周期报告 |
+| [app-competitor-research](Work/app-competitor-research/) | `产品调研`、`竞品分析`、`功能清单`、`competitor research` | `使用 app-competitor-research skill，调研这个 App Store 链接的功能和同类竞品` | App 竞品调研：苹果公开接口采集元数据/评论，产出功能清单与竞品对比 |
 
 
 ## 🎮 Fun — 休闲类技能
