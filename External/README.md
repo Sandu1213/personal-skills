@@ -31,6 +31,7 @@
 | research | `mattpocock/skills` | [skills/engineering/research](https://github.com/mattpocock/skills/tree/main/skills/engineering/research) | 调研问题、收集文档与 API 事实，委派带来源的资料阅读 | `External`，如需本地化可迁移到 `Agent/research` | `已安装` | 安装：`npx skills add mattpocock/skills --skill research` |
 | diagnosing-bugs | `mattpocock/skills` | [skills/engineering/diagnosing-bugs](https://github.com/mattpocock/skills/tree/main/skills/engineering/diagnosing-bugs) | 诊断报错、失败、异常或变慢的行为，先复现再定位根因 | `External`，如需本地化可迁移到 `Work/diagnosing-bugs` | `已安装` | 安装：`npx skills add mattpocock/skills --skill diagnosing-bugs` |
 | agent-reach | `Panniantong/Agent-Reach` | [github.com/Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach) | 网页搜索与读取，覆盖小红书、微博、推特、B站、Reddit、GitHub、YouTube、公众号、RSS 等平台 | `External` | `已安装` | 依赖 `agent-reach` CLI，首次运行 `agent-reach install --env=auto` 安装工具 |
+| app-competitor-research | `Sandu1213/app-competitor-research` | [skills/app-competitor-research](https://github.com/Sandu1213/app-competitor-research/tree/main/skills/app-competitor-research) | App 产品与竞品调研：苹果公开接口采集元数据、关键词竞品和评论，产出功能清单与竞品对比 | `External`（自有公开仓库） | `已安装` | 唯一维护源是公开仓库，本仓库不再保留副本。安装：`npx skills add Sandu1213/app-competitor-research -g -y`；更新：`npx skills update app-competitor-research -g -y` |
 
 ## 新增记录模板
 
